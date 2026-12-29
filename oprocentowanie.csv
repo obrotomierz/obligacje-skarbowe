@@ -1162,6 +1162,7 @@ COI1127,4,rok,5.35
 COI1227,1,rok,6.75
 COI1227,2,rok,6.25
 COI1227,3,rok,4.05
+COI1227,4,rok,4.75
 COI0128,1,rok,6.65
 COI0128,2,rok,5.95
 COI0128,3,rok,3.75
@@ -1197,6 +1198,7 @@ COI1128,2,rok,4.4
 COI1128,3,rok,5.6
 COI1228,1,rok,6.3
 COI1228,2,rok,4.3
+COI1228,3,rok,5
 COI0129,1,rok,6.3
 COI0129,2,rok,4
 COI0229,1,rok,6.3
@@ -1220,6 +1222,7 @@ COI1029,2,rok,4.9
 COI1129,1,rok,5.25
 COI1129,2,rok,5.6
 COI1229,1,rok,5
+COI1229,2,rok,5
 COI0130,1,rok,5
 COI0230,1,rok,5
 COI0330,1,rok,5
@@ -1231,6 +1234,7 @@ COI0830,1,rok,4.75
 COI0930,1,rok,4.75
 COI1030,1,rok,4.75
 COI1130,1,rok,4.75
+COI1230,1,rok,4.75
 DOR0624,1,miesiąc,5.5
 DOR0624,2,miesiąc,6.25
 DOR0624,3,miesiąc,6.75
@@ -1998,6 +2002,7 @@ DOR0127,20,miesiąc,3.9
 DOR0127,21,miesiąc,3.9
 DOR0127,22,miesiąc,3.9
 DOR0127,23,miesiąc,3.9
+DOR0127,24,miesiąc,3.9
 DOR0227,1,miesiąc,5.9
 DOR0227,2,miesiąc,5.9
 DOR0227,3,miesiąc,5.9
@@ -2020,6 +2025,7 @@ DOR0227,19,miesiąc,3.9
 DOR0227,20,miesiąc,3.9
 DOR0227,21,miesiąc,3.9
 DOR0227,22,miesiąc,3.9
+DOR0227,23,miesiąc,3.9
 DOR0327,1,miesiąc,5.9
 DOR0327,2,miesiąc,5.9
 DOR0327,3,miesiąc,5.9
@@ -2041,6 +2047,7 @@ DOR0327,18,miesiąc,3.9
 DOR0327,19,miesiąc,3.9
 DOR0327,20,miesiąc,3.9
 DOR0327,21,miesiąc,3.9
+DOR0327,22,miesiąc,3.9
 DOR0427,1,miesiąc,5.9
 DOR0427,2,miesiąc,5.9
 DOR0427,3,miesiąc,5.4
@@ -2061,6 +2068,7 @@ DOR0427,17,miesiąc,3.9
 DOR0427,18,miesiąc,3.9
 DOR0427,19,miesiąc,3.9
 DOR0427,20,miesiąc,3.9
+DOR0427,21,miesiąc,3.9
 DOR0527,1,miesiąc,5.9
 DOR0527,2,miesiąc,5.4
 DOR0527,3,miesiąc,5.4
@@ -2080,6 +2088,7 @@ DOR0527,16,miesiąc,3.9
 DOR0527,17,miesiąc,3.9
 DOR0527,18,miesiąc,3.9
 DOR0527,19,miesiąc,3.9
+DOR0527,20,miesiąc,3.9
 DOR0627,1,miesiąc,5.4
 DOR0627,2,miesiąc,5.4
 DOR0627,3,miesiąc,5.15
@@ -2098,6 +2107,7 @@ DOR0627,15,miesiąc,3.9
 DOR0627,16,miesiąc,3.9
 DOR0627,17,miesiąc,3.9
 DOR0627,18,miesiąc,3.9
+DOR0627,19,miesiąc,3.9
 DOR0727,1,miesiąc,5.4
 DOR0727,2,miesiąc,5.15
 DOR0727,3,miesiąc,5.15
@@ -2115,6 +2125,7 @@ DOR0727,14,miesiąc,3.9
 DOR0727,15,miesiąc,3.9
 DOR0727,16,miesiąc,3.9
 DOR0727,17,miesiąc,3.9
+DOR0727,18,miesiąc,3.9
 DOR0827,1,miesiąc,5.15
 DOR0827,2,miesiąc,5.15
 DOR0827,3,miesiąc,4.9
@@ -2131,6 +2142,7 @@ DOR0827,13,miesiąc,3.9
 DOR0827,14,miesiąc,3.9
 DOR0827,15,miesiąc,3.9
 DOR0827,16,miesiąc,3.9
+DOR0827,17,miesiąc,3.9
 DOR0927,1,miesiąc,5.15
 DOR0927,2,miesiąc,4.9
 DOR0927,3,miesiąc,4.65
@@ -2146,6 +2158,7 @@ DOR0927,12,miesiąc,3.9
 DOR0927,13,miesiąc,3.9
 DOR0927,14,miesiąc,3.9
 DOR0927,15,miesiąc,3.9
+DOR0927,16,miesiąc,3.9
 DOR1027,1,miesiąc,4.9
 DOR1027,2,miesiąc,4.65
 DOR1027,3,miesiąc,4.4
@@ -2160,6 +2173,7 @@ DOR1027,11,miesiąc,3.9
 DOR1027,12,miesiąc,3.9
 DOR1027,13,miesiąc,3.9
 DOR1027,14,miesiąc,3.9
+DOR1027,15,miesiąc,3.9
 DOR1127,1,miesiąc,4.65
 DOR1127,2,miesiąc,4.4
 DOR1127,3,miesiąc,4.15
@@ -2173,6 +2187,7 @@ DOR1127,10,miesiąc,3.9
 DOR1127,11,miesiąc,3.9
 DOR1127,12,miesiąc,3.9
 DOR1127,13,miesiąc,3.9
+DOR1127,14,miesiąc,3.9
 DOR1227,1,miesiąc,4.4
 DOR1227,2,miesiąc,4.15
 DOR1227,3,miesiąc,4.15
@@ -2185,6 +2200,7 @@ DOR1227,9,miesiąc,3.9
 DOR1227,10,miesiąc,3.9
 DOR1227,11,miesiąc,3.9
 DOR1227,12,miesiąc,3.9
+DOR1227,13,miesiąc,3.9
 DOR0128,1,miesiąc,4.4
 DOR0128,2,miesiąc,4.15
 DOR0128,3,miesiąc,4.15
@@ -2196,6 +2212,7 @@ DOR0128,8,miesiąc,3.9
 DOR0128,9,miesiąc,3.9
 DOR0128,10,miesiąc,3.9
 DOR0128,11,miesiąc,3.9
+DOR0128,12,miesiąc,3.9
 DOR0228,1,miesiąc,4.4
 DOR0228,2,miesiąc,4.15
 DOR0228,3,miesiąc,3.9
@@ -2206,6 +2223,7 @@ DOR0228,7,miesiąc,3.9
 DOR0228,8,miesiąc,3.9
 DOR0228,9,miesiąc,3.9
 DOR0228,10,miesiąc,3.9
+DOR0228,11,miesiąc,3.9
 DOR0328,1,miesiąc,4.4
 DOR0328,2,miesiąc,3.9
 DOR0328,3,miesiąc,3.9
@@ -2215,6 +2233,7 @@ DOR0328,6,miesiąc,3.9
 DOR0328,7,miesiąc,3.9
 DOR0328,8,miesiąc,3.9
 DOR0328,9,miesiąc,3.9
+DOR0328,10,miesiąc,3.9
 DOR0428,1,miesiąc,4.15
 DOR0428,2,miesiąc,3.9
 DOR0428,3,miesiąc,3.9
@@ -2223,6 +2242,7 @@ DOR0428,5,miesiąc,3.9
 DOR0428,6,miesiąc,3.9
 DOR0428,7,miesiąc,3.9
 DOR0428,8,miesiąc,3.9
+DOR0428,9,miesiąc,3.9
 DOR0528,1,miesiąc,4.15
 DOR0528,2,miesiąc,3.9
 DOR0528,3,miesiąc,3.9
@@ -2230,27 +2250,35 @@ DOR0528,4,miesiąc,3.9
 DOR0528,5,miesiąc,3.9
 DOR0528,6,miesiąc,3.9
 DOR0528,7,miesiąc,3.9
+DOR0528,8,miesiąc,3.9
 DOR0628,1,miesiąc,4.15
 DOR0628,2,miesiąc,3.9
 DOR0628,3,miesiąc,3.9
 DOR0628,4,miesiąc,3.9
 DOR0628,5,miesiąc,3.9
 DOR0628,6,miesiąc,3.9
+DOR0628,7,miesiąc,3.9
 DOR0728,1,miesiąc,4.15
 DOR0728,2,miesiąc,3.9
 DOR0728,3,miesiąc,3.9
 DOR0728,4,miesiąc,3.9
 DOR0728,5,miesiąc,3.9
+DOR0728,6,miesiąc,3.9
 DOR0828,1,miesiąc,4.15
 DOR0828,2,miesiąc,3.9
 DOR0828,3,miesiąc,3.9
 DOR0828,4,miesiąc,3.9
+DOR0828,5,miesiąc,3.9
 DOR0928,1,miesiąc,4.15
 DOR0928,2,miesiąc,3.9
 DOR0928,3,miesiąc,3.9
+DOR0928,4,miesiąc,3.9
 DOR1028,1,miesiąc,4.15
 DOR1028,2,miesiąc,3.9
+DOR1028,3,miesiąc,3.9
 DOR1128,1,miesiąc,4.15
+DOR1128,2,miesiąc,3.9
+DOR1228,1,miesiąc,4.15
 DOS0601,1,cały okres (stała stopa),10
 DOS0701,1,cały okres (stała stopa),10
 DOS0801,1,cały okres (stała stopa),10
@@ -4116,6 +4144,7 @@ EDO1227,6,rok,19.4
 EDO1227,7,rok,8.1
 EDO1227,8,rok,6.5
 EDO1227,9,rok,4.3
+EDO1227,10,rok,5
 EDO0128,1,rok,2.7
 EDO0128,2,rok,2.8
 EDO0128,3,rok,4.1
@@ -4223,6 +4252,7 @@ EDO1228,5,rok,19.4
 EDO1228,6,rok,8.1
 EDO1228,7,rok,6.5
 EDO1228,8,rok,4.3
+EDO1228,9,rok,5
 EDO0129,1,rok,2.7
 EDO0129,2,rok,4.1
 EDO0129,3,rok,4.5
@@ -4318,6 +4348,7 @@ EDO1229,4,rok,19.4
 EDO1229,5,rok,8.1
 EDO1229,6,rok,6.5
 EDO1229,7,rok,4.3
+EDO1229,8,rok,5
 EDO0130,1,rok,2.7
 EDO0130,2,rok,4.5
 EDO0130,3,rok,9.3
@@ -4401,6 +4432,7 @@ EDO1230,3,rok,18.9
 EDO1230,4,rok,7.6
 EDO1230,5,rok,6
 EDO1230,6,rok,3.8
+EDO1230,7,rok,4.5
 EDO0131,1,rok,1.7
 EDO0131,2,rok,8.8
 EDO0131,3,rok,18.5
@@ -4472,6 +4504,7 @@ EDO1231,2,rok,18.9
 EDO1231,3,rok,7.6
 EDO1231,4,rok,6
 EDO1231,5,rok,3.8
+EDO1231,6,rok,4.5
 EDO0132,1,rok,1.7
 EDO0132,2,rok,18.5
 EDO0132,3,rok,7.6
@@ -4531,6 +4564,7 @@ EDO1232,1,rok,7.25
 EDO1232,2,rok,7.85
 EDO1232,3,rok,6.25
 EDO1232,4,rok,4.05
+EDO1232,5,rok,4.75
 EDO0133,1,rok,7.25
 EDO0133,2,rok,7.85
 EDO0133,3,rok,5.95
@@ -4578,6 +4612,7 @@ EDO1133,4,rok,5.6
 EDO1233,1,rok,7
 EDO1233,2,rok,6.5
 EDO1233,3,rok,4.3
+EDO1233,4,rok,5
 EDO0134,1,rok,6.9
 EDO0134,2,rok,6.2
 EDO0134,3,rok,4
@@ -4613,6 +4648,7 @@ EDO1134,2,rok,4.9
 EDO1134,3,rok,6.1
 EDO1234,1,rok,6.55
 EDO1234,2,rok,4.8
+EDO1234,3,rok,5.5
 EDO0135,1,rok,6.55
 EDO0135,2,rok,4.5
 EDO0235,1,rok,6.55
@@ -4636,6 +4672,7 @@ EDO1035,2,rok,5.4
 EDO1135,1,rok,5.75
 EDO1135,2,rok,6.1
 EDO1235,1,rok,5.6
+EDO1235,2,rok,5.5
 EDO0136,1,rok,5.6
 EDO0236,1,rok,5.6
 EDO0336,1,rok,5.6
@@ -4647,6 +4684,7 @@ EDO0836,1,rok,5.35
 EDO0936,1,rok,5.35
 EDO1036,1,rok,5.35
 EDO1136,1,rok,5.35
+EDO1236,1,rok,5.35
 OTS0118,1,cały okres,1.5
 OTS0218,1,cały okres,1.5
 OTS0318,1,cały okres,1.5
@@ -4757,6 +4795,7 @@ OTS1126,1,cały okres,2
 OTS1226,1,cały okres,2
 OTS0127,1,cały okres,2
 OTS0227,1,cały okres,2
+OTS0327,1,cały okres,2
 ROD1028,1,rok,3
 ROD1028,2,rok,3.8
 ROD1028,3,rok,4
@@ -4789,6 +4828,7 @@ ROD1228,7,rok,19.9
 ROD1228,8,rok,8.6
 ROD1228,9,rok,7
 ROD1228,10,rok,4.8
+ROD1228,11,rok,5.5
 ROD0129,1,rok,3.2
 ROD0129,2,rok,4.5
 ROD0129,3,rok,3.3
@@ -4908,6 +4948,7 @@ ROD1229,6,rok,19.9
 ROD1229,7,rok,8.6
 ROD1229,8,rok,7
 ROD1229,9,rok,4.8
+ROD1229,10,rok,5.5
 ROD0130,1,rok,3.2
 ROD0130,2,rok,3.3
 ROD0130,3,rok,4.6
@@ -5015,6 +5056,7 @@ ROD1230,5,rok,19.9
 ROD1230,6,rok,8.6
 ROD1230,7,rok,7
 ROD1230,8,rok,4.8
+ROD1230,9,rok,5.5
 ROD0131,1,rok,3.2
 ROD0131,2,rok,4.6
 ROD0131,3,rok,5
@@ -5110,6 +5152,7 @@ ROD1231,4,rok,19.9
 ROD1231,5,rok,8.6
 ROD1231,6,rok,7
 ROD1231,7,rok,4.8
+ROD1231,8,rok,5.5
 ROD0132,1,rok,3.2
 ROD0132,2,rok,5
 ROD0132,3,rok,9.8
@@ -5193,6 +5236,7 @@ ROD1232,3,rok,19.4
 ROD1232,4,rok,8.1
 ROD1232,5,rok,6.5
 ROD1232,6,rok,4.3
+ROD1232,7,rok,5
 ROD0133,1,rok,2
 ROD0133,2,rok,9.3
 ROD0133,3,rok,19
@@ -5264,6 +5308,7 @@ ROD1233,2,rok,19.4
 ROD1233,3,rok,8.1
 ROD1233,4,rok,6.5
 ROD1233,5,rok,4.3
+ROD1233,6,rok,5
 ROD0134,1,rok,2
 ROD0134,2,rok,19
 ROD0134,3,rok,8.1
@@ -5323,6 +5368,7 @@ ROD1234,1,rok,7.5
 ROD1234,2,rok,8.35
 ROD1234,3,rok,6.75
 ROD1234,4,rok,4.55
+ROD1234,5,rok,5.25
 ROD0135,1,rok,7.5
 ROD0135,2,rok,8.35
 ROD0135,3,rok,6.45
@@ -5370,6 +5416,7 @@ ROD1135,4,rok,6.1
 ROD1235,1,rok,7.25
 ROD1235,2,rok,7
 ROD1235,3,rok,4.8
+ROD1235,4,rok,5.5
 ROD0136,1,rok,7.15
 ROD0136,2,rok,6.7
 ROD0136,3,rok,4.5
@@ -5405,6 +5452,7 @@ ROD1136,2,rok,5.4
 ROD1136,3,rok,6.6
 ROD1236,1,rok,6.8
 ROD1236,2,rok,5.3
+ROD1236,3,rok,6
 ROD0137,1,rok,6.8
 ROD0137,2,rok,5
 ROD0237,1,rok,6.8
@@ -5428,6 +5476,7 @@ ROD1037,2,rok,5.9
 ROD1137,1,rok,6
 ROD1137,2,rok,6.6
 ROD1237,1,rok,5.85
+ROD1237,2,rok,6
 ROD0138,1,rok,5.85
 ROD0238,1,rok,5.85
 ROD0338,1,rok,5.85
@@ -5439,6 +5488,7 @@ ROD0838,1,rok,5.6
 ROD0938,1,rok,5.6
 ROD1038,1,rok,5.6
 ROD1138,1,rok,5.6
+ROD1238,1,rok,5.6
 ROR0623,1,miesiąc,5.25
 ROR0623,2,miesiąc,6
 ROR0623,3,miesiąc,6.5
@@ -5966,6 +6016,7 @@ ROR0127,8,miesiąc,3.75
 ROR0127,9,miesiąc,3.75
 ROR0127,10,miesiąc,3.75
 ROR0127,11,miesiąc,3.75
+ROR0127,12,miesiąc,3.75
 ROR0227,1,miesiąc,4.25
 ROR0227,2,miesiąc,4
 ROR0227,3,miesiąc,3.75
@@ -5976,6 +6027,7 @@ ROR0227,7,miesiąc,3.75
 ROR0227,8,miesiąc,3.75
 ROR0227,9,miesiąc,3.75
 ROR0227,10,miesiąc,3.75
+ROR0227,11,miesiąc,3.75
 ROR0327,1,miesiąc,4.25
 ROR0327,2,miesiąc,3.75
 ROR0327,3,miesiąc,3.75
@@ -5985,6 +6037,7 @@ ROR0327,6,miesiąc,3.75
 ROR0327,7,miesiąc,3.75
 ROR0327,8,miesiąc,3.75
 ROR0327,9,miesiąc,3.75
+ROR0327,10,miesiąc,3.75
 ROR0427,1,miesiąc,4
 ROR0427,2,miesiąc,3.75
 ROR0427,3,miesiąc,3.75
@@ -5993,6 +6046,7 @@ ROR0427,5,miesiąc,3.75
 ROR0427,6,miesiąc,3.75
 ROR0427,7,miesiąc,3.75
 ROR0427,8,miesiąc,3.75
+ROR0427,9,miesiąc,3.75
 ROR0527,1,miesiąc,4
 ROR0527,2,miesiąc,3.75
 ROR0527,3,miesiąc,3.75
@@ -6000,27 +6054,35 @@ ROR0527,4,miesiąc,3.75
 ROR0527,5,miesiąc,3.75
 ROR0527,6,miesiąc,3.75
 ROR0527,7,miesiąc,3.75
+ROR0527,8,miesiąc,3.75
 ROR0627,1,miesiąc,4
 ROR0627,2,miesiąc,3.75
 ROR0627,3,miesiąc,3.75
 ROR0627,4,miesiąc,3.75
 ROR0627,5,miesiąc,3.75
 ROR0627,6,miesiąc,3.75
+ROR0627,7,miesiąc,3.75
 ROR0727,1,miesiąc,4
 ROR0727,2,miesiąc,3.75
 ROR0727,3,miesiąc,3.75
 ROR0727,4,miesiąc,3.75
 ROR0727,5,miesiąc,3.75
+ROR0727,6,miesiąc,3.75
 ROR0827,1,miesiąc,4
 ROR0827,2,miesiąc,3.75
 ROR0827,3,miesiąc,3.75
 ROR0827,4,miesiąc,3.75
+ROR0827,5,miesiąc,3.75
 ROR0927,1,miesiąc,4
 ROR0927,2,miesiąc,3.75
 ROR0927,3,miesiąc,3.75
+ROR0927,4,miesiąc,3.75
 ROR1027,1,miesiąc,4
 ROR1027,2,miesiąc,3.75
+ROR1027,3,miesiąc,3.75
 ROR1127,1,miesiąc,4
+ROR1127,2,miesiąc,3.75
+ROR1227,1,miesiąc,4
 ROS1022,1,rok,2.6
 ROS1022,2,rok,3.55
 ROS1022,3,rok,3.75
@@ -6398,6 +6460,7 @@ ROS1227,2,rok,19.15
 ROS1227,3,rok,7.85
 ROS1227,4,rok,6.25
 ROS1227,5,rok,4.05
+ROS1227,6,rok,4.75
 ROS0128,1,rok,1.5
 ROS0128,2,rok,18.75
 ROS0128,3,rok,7.85
@@ -6457,6 +6520,7 @@ ROS1228,1,rok,7.2
 ROS1228,2,rok,8.1
 ROS1228,3,rok,6.5
 ROS1228,4,rok,4.3
+ROS1228,5,rok,5
 ROS0129,1,rok,7.2
 ROS0129,2,rok,8.1
 ROS0129,3,rok,6.2
@@ -6504,6 +6568,7 @@ ROS1129,4,rok,5.85
 ROS1229,1,rok,6.95
 ROS1229,2,rok,6.75
 ROS1229,3,rok,4.55
+ROS1229,4,rok,5.25
 ROS0130,1,rok,6.85
 ROS0130,2,rok,6.45
 ROS0130,3,rok,4.25
@@ -6539,6 +6604,7 @@ ROS1130,2,rok,4.9
 ROS1130,3,rok,6.1
 ROS1230,1,rok,6.5
 ROS1230,2,rok,4.8
+ROS1230,3,rok,5.5
 ROS0131,1,rok,6.5
 ROS0131,2,rok,4.5
 ROS0231,1,rok,6.5
@@ -6562,6 +6628,7 @@ ROS1031,2,rok,5.4
 ROS1131,1,rok,5.45
 ROS1131,2,rok,6.1
 ROS1231,1,rok,5.2
+ROS1231,2,rok,5.5
 ROS0132,1,rok,5.2
 ROS0232,1,rok,5.2
 ROS0332,1,rok,5.2
@@ -6573,6 +6640,7 @@ ROS0832,1,rok,5
 ROS0932,1,rok,5
 ROS1032,1,rok,5
 ROS1132,1,rok,5
+ROS1232,1,rok,5
 TOS0825,1,cały okres (stała stopa),6.5
 TOS0925,1,cały okres (stała stopa),6.5
 TOS1025,1,cały okres (stała stopa),6.85
@@ -6625,6 +6693,7 @@ TOS0829,1,cały okres (stała stopa),4.4
 TOS0929,1,cały okres (stała stopa),4.4
 TOS1029,1,cały okres (stała stopa),4.4
 TOS1129,1,cały okres (stała stopa),4.4
+TOS1229,1,cały okres (stała stopa),4.4
 TOZ0515,1,półrocze,4.97
 TOZ0515,2,półrocze,4.77
 TOZ0515,3,półrocze,3.26
@@ -7363,3 +7432,72 @@ TOZ0725,3,półrocze,6.95
 TOZ0725,4,półrocze,5.82
 TOZ0725,5,półrocze,5.86
 TOZ0725,6,półrocze,5.78
+KOS1214,1,miesiąc,1
+KOS1214,2,miesiąc,1
+KOS1214,3,miesiąc,1
+KOS1214,4,miesiąc,1
+KOS1214,5,miesiąc,1
+KOS1214,6,miesiąc,3
+KOS1214,7,miesiąc,3
+KOS1214,8,miesiąc,3
+KOS1214,9,miesiąc,3
+KOS1214,10,miesiąc,3
+KOS1214,11,miesiąc,3
+KOS1214,12,miesiąc,3
+KOS1214,13,miesiąc,13
+KOS0914,1,miesiąc,1
+KOS0914,2,miesiąc,2
+KOS0914,3,miesiąc,2
+KOS0914,4,miesiąc,2
+KOS0914,5,miesiąc,2
+KOS0914,6,miesiąc,2
+KOS0914,7,miesiąc,7
+KOS0216,1,miesiąc,0.4
+KOS0216,2,miesiąc,0.4
+KOS0216,3,miesiąc,0.4
+KOS0216,4,miesiąc,1.4
+KOS0216,5,miesiąc,1.4
+KOS0216,6,miesiąc,1.4
+KOS0216,7,miesiąc,1.4
+KOS0216,8,miesiąc,1.4
+KOS0216,9,miesiąc,1.4
+KOS0216,10,miesiąc,1.4
+KOS0216,11,miesiąc,1.4
+KOS0216,12,miesiąc,1.4
+KOS0216,13,miesiąc,1.4
+KOS0216,14,miesiąc,14.14
+KOS1016,1,miesiąc,0.11
+KOS1016,2,miesiąc,0.11
+KOS1016,3,miesiąc,1.11
+KOS1016,4,miesiąc,1.11
+KOS1016,5,miesiąc,1.11
+KOS1016,6,miesiąc,1.11
+KOS1016,7,miesiąc,1.11
+KOS1016,8,miesiąc,1.11
+KOS1016,9,miesiąc,2.11
+KOS1016,10,miesiąc,2.11
+KOS1016,11,miesiąc,11.11
+POS0419,1,cały okres,1.5
+POS0420,1,cały okres,1.5
+POS0323,1,cały okres,1.5
+TZ0215,1,półrocze,5.01
+SP1206,1,cały okres (stała stopa),9
+SP0307,1,cały okres (stała stopa),8
+SP0607,1,cały okres (stała stopa),8
+SP0907,1,cały okres (stała stopa),6.5
+SP1207,1,cały okres (stała stopa),5.5
+SP0308,1,cały okres (stała stopa),5
+SP0608,1,cały okres (stała stopa),4.5
+SP0908,1,cały okres (stała stopa),4.5
+SP1208,1,cały okres (stała stopa),6.5
+SP0309,1,cały okres (stała stopa),6.5
+SP0609,1,cały okres (stała stopa),7
+SP0909,1,cały okres (stała stopa),7.3
+SP1209,1,cały okres (stała stopa),6.5
+SP0310,1,cały okres (stała stopa),5.5
+SP0610,1,cały okres (stała stopa),5
+SP0910,1,cały okres (stała stopa),4.4
+SP1210,1,cały okres (stała stopa),4.5
+IR0300,1,cały okres,10.9
+RS0700,1,cały okres,10.5
+RS1000,1,cały okres,11
